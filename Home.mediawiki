@@ -1,0 +1,68 @@
+Content-Type: text/x-zim-wiki
+Wiki-Format: zim 0.6
+Creation-Date: 2021-02-11T09:35:08+01:00
+
+====== NachtderBiblitheken2021 ======
+Created Thursday 11 February 2021
+
+Termin ist 19.03.2021 
+
+===== Vorraussetzungen / Rahmenbedingungen =====
+* Ein bzw. mehrere kurze Videos
+* Aufführung in in Livestreams 
+* Filmarbeiten im Space nur mit 2(?) Personen
+
+
+
+===== Vorbereitungen zu Ideenfindung =====
+	* https://www.youtube.com/watch?v=7me0iiLSKMQ
+	* https://www.youtube.com/watch?v=v7F_tQhtlNk
+	* 99 Fire Film Awards 
+		* https://www.youtube.com/c/99FIRE-FILMS/featured
+		* Thema von 2011 : Alles Gute beginnt mit einem guten Kaffee
+			* [[https://www.youtube.com/watch?v=J1ELv6JqbiY&list=PLio3NJ4L5pp3aReux5A6HGpFlW9jh8jn_&index=2|Bester Film 2011: Ding Dong - Kurzfilm | 99FIRE-FILMS-AWARD]]
+			* [[https://www.youtube.com/watch?v=lTYgyPM9z88&list=PLio3NJ4L5pp3aReux5A6HGpFlW9jh8jn_&index=3|Murphy's Love - Kurzfilm von Axel König. 3 Platz Bester Film, 99Fire-Film-Awards 2011]]
+			* [[Jedes Böhnchen... Kurzfilm von Moritz Schreiner, Gewinner Beste Idee, 99Fire-Films-Award 2011]]
+		* 99 Stunden Erstellungszeit
+			* 12 Tage bei 8 Stunden pro Tag 
+			* 24 Tage bei 4 Stunden pro Tag
+			* Videolänge 99 Sekunden 
+
+[[PlanungAufwand]]
+	https://filmpuls.info/checkliste-fuer-dreharbeiten-film-und-video/
+https://lehrerfortbildung-bw.de/st_digital/medienwerkstatt/multimedia/video-im-unterricht/prod/plan/
+
+===== Art des Videos =====
+	* Art der Vide
+	* **Geschichte erzählen**
+	* Dokumenation des Spaces 
+	* Foto Stop Motion-Story
+	* Audio
+		* Musik
+			* freie Musik aus dem Internet 
+			* selbst komponiert und selbst gespielt - nicht empfehlenswert, da Zeitaufwand , außer wir haben einen Musiker in unseren Reihen
+			* Rechtliche Prüfung ok
+				* https://freepd.com/ Public Domain-Musik 
+			* Rechtliche Dateils müssen geprüft werden
+			* https://www.pastemagazine.com/copyright
+			* https://musopen.org/de/music/happy/
+		* Dialoge
+		* Off-Kommentar
+			* Sprecherauswahl : ggf. geübter Sprecher?
+
+
+===== Themenvorschläge =====
+	* Im Juni hat der Hobbybrauer einen Handzettel vom Makerspace gesehen und ist  mit seinem Projekt (Trichter für eine Malzfühle) losmarschiert
+
+===== Technische Umsetzung =====
+
+
+===== Aufgaben =====
+Idee festlegen
+Exposé schreiben 
+	Drehbuch / Storyboard
+	Musikaufwahl
+	Auswahl Drehorte
+	
+	
+
